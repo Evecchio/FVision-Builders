@@ -89,21 +89,24 @@ const teamMembers = [
     role: "Client Partner & Project Manager",
     sub: "Dirección de Proyectos, Procesos & Estrategia de Entrega",
     bio: "Licenciado en Administración (UTN FRBA). Especialista en dirección de proyectos tecnológicos de punta a punta, relevamiento funcional (BPMN) y arquitectura de soluciones operativas. Con trayectoria previa gestionando cuentas corporativas en Europa y LATAM (Syntax), lidera el diagnóstico de negocio, la definición de alcance (SOW) y el cumplimiento en tiempo y forma.",
-    tags: ["Project Management", "Discovery & Alcance (SOW)", "Procesos BPMN & UAT", "Metodologías Ágiles"]
+    tags: ["Project Management", "Discovery & Alcance (SOW)", "Procesos BPMN & UAT", "Metodologías Ágiles"],
+    linkedin: "https://www.linkedin.com/in/ezequiel-vecchio/"
   },
   {
     name: "Emanuel Vecchio",
     role: "Lead Software Engineer & Computer Vision Specialist",
     sub: "Arquitectura Backend, Sistemas Agénticos & Visión Artificial",
     bio: "Especialista en diseño y desarrollo de arquitecturas backend de alto rendimiento (Python/FastAPI, Node.js), microservicios contenerizados en Docker, orquestación de agentes con integración de herramientas y sistemas de visión computacional y extracción documental (OCR) en producción.",
-    tags: ["FastAPI & Python", "Docker & Microservicios", "Computer Vision & OCR", "Integración de Sistemas"]
+    tags: ["FastAPI & Python", "Docker & Microservicios", "Computer Vision & OCR", "Integración de Sistemas"],
+    linkedin: "https://www.linkedin.com/in/rnrneverdies/"
   },
   {
     name: "Eugenio Rezende",
     role: "Lead Data Scientist & Machine Learning Engineer",
     sub: "Ingeniería de Datos, Modelado Predictivo & Sistemas RAG",
     bio: "Especialista en auditoría de silos de información, diseño de pipelines automatizados de ingesta y calidad de datos (ETL), modelado estadístico y predictivo supervisado (demanda, churn, scoring comercial), buscadores corporativos vectoriales y trazabilidad con MLflow.",
-    tags: ["Pipelines ETL & Data Quality", "Machine Learning Supervisado", "RAG Corporativo Privado", "MLflow & Analítica"]
+    tags: ["Pipelines ETL & Data Quality", "Machine Learning Supervisado", "RAG Corporativo Privado", "MLflow & Analítica"],
+    linkedin: "https://www.linkedin.com/in/eugenio-s-oficial/"
   }
 ];
 
@@ -338,7 +341,7 @@ export default function App() {
             </div>
             <div className="grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem', marginTop: '2rem' }}>
               {teamMembers.map((member) => (
-                <div key={member.name} style={{ border: 'var(--border-thick)', borderRadius: 'var(--radius-md)', padding: '1.75rem', background: 'var(--paper)', boxShadow: 'var(--shadow-flat)' }}>
+                <div key={member.name} style={{ border: 'var(--border-thick)', borderRadius: 'var(--radius-md)', padding: '1.75rem', background: 'var(--paper)', boxShadow: 'var(--shadow-flat)', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ marginBottom: '1rem', borderBottom: 'var(--border-thick)', paddingBottom: '0.85rem' }}>
                     <h3 style={{ fontSize: '1.45rem', fontWeight: 800, lineHeight: 1.2 }}>{member.name}</h3>
                     <span style={{ fontFamily: 'var(--font-mono, monospace)', fontSize: '0.78rem', fontWeight: 700, color: 'var(--accent)', marginTop: '0.25rem', display: 'block', textTransform: 'uppercase' }}>{member.role}</span>
@@ -349,6 +352,19 @@ export default function App() {
                     {member.tags.map((tag) => (
                       <span className="tag" key={tag}>{tag}</span>
                     ))}
+                  </div>
+                  <div style={{ marginTop: 'auto', paddingTop: '1.15rem' }}>
+                    <a
+                      className="button"
+                      href={member.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.85rem', padding: '0.45rem 0.85rem' }}
+                    >
+                      <Linkedin size={15} />
+                      LinkedIn
+                      <ArrowUpRight size={14} />
+                    </a>
                   </div>
                 </div>
               ))}

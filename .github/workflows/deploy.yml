@@ -6,6 +6,7 @@ on:
     paths:
       - "portfolio-ezequiel.html"
       - "logo.png"
+      - "og-banner.png"
       - ".github/workflows/deploy.yml"
   workflow_dispatch:
 
@@ -33,6 +34,7 @@ jobs:
           mkdir -p _site
           cp portfolio-ezequiel.html _site/index.html
           cp logo.png _site/logo.png
+          cp og-banner.png _site/og-banner.png
           touch _site/.nojekyll
 
       - name: Configure GitHub Pages

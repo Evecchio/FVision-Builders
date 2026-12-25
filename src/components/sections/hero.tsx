@@ -21,7 +21,7 @@ export function Hero() {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
           </span>
-          <span className="text-sm font-sans font-medium text-slate-300">Time-to-Value en 2 a 4 Semanas • Alcance Cerrado • Cero Burocracia</span>
+          <span className="text-sm font-sans font-medium text-slate-300">Primer circuito en 2 a 4 semanas • Sin cambiar tu ERP • Fábricas PyME, Distribuidoras y Estudios</span>
         </motion.div>
 
         {/* Main Title */}
@@ -32,11 +32,11 @@ export function Hero() {
           className="max-w-4xl mx-auto"
         >
           <h1 className="font-display text-4xl md:text-6xl lg:text-7xl font-bold leading-[1.1] tracking-tight text-white mb-6">
-            Ingeniería de Datos, <br />
+            Pedidos, remitos y facturas <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-              IA Aplicada y Automatización
+              sin carga manual
             </span>
-            <br /> para Operaciones Reales
+            <br /> sin cambiar tu sistema
           </h1>
         </motion.div>
 
@@ -48,7 +48,7 @@ export function Hero() {
           className="max-w-2xl mx-auto mb-10"
         >
           <p className="text-lg md:text-xl font-sans text-slate-400 leading-relaxed">
-            Transformamos procesos manuales, documentos dispersos y silos de información en sistemas productivos integrados a tu operación en ciclos de alcance cerrado de 2 a 4 semanas.
+            Conectamos WhatsApp, audios, correo, Excel y tu ERP en ciclos cerrados de 2 a 4 semanas, con control humano en excepciones y operación gestionada mes a mes.
           </p>
         </motion.div>
 
@@ -60,10 +60,10 @@ export function Hero() {
           className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto"
         >
           <a
-            href="#contacto"
+            href="#contact"
             className="group relative inline-flex items-center justify-center text-base font-semibold transition-all focus-visible:outline-none bg-primary text-white h-14 px-8 rounded-full w-full sm:w-auto shadow-[0_0_20px_rgba(59,130,246,0.4)] hover:shadow-[0_0_30px_rgba(59,130,246,0.6)] hover:scale-105"
           >
-            <span>Solicitar Diagnóstico Técnico</span>
+            <span>Evaluar mi circuito sin costo</span>
             <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
           </a>
           
@@ -71,7 +71,7 @@ export function Hero() {
             href="#services"
             className="inline-flex items-center justify-center text-base font-semibold transition-all focus-visible:outline-none border border-slate-700 bg-slate-800/50 hover:bg-slate-800 text-white h-14 px-8 w-full sm:w-auto rounded-full backdrop-blur-md"
           >
-            Explorar Áreas de Práctica
+            Ver el circuito en 3 pasos
           </a>
         </motion.div>
 
@@ -86,22 +86,22 @@ export function Hero() {
             <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary group-hover:scale-110 transition-transform">
               <Database className="w-6 h-6" />
             </div>
-            <span className="text-3xl font-display font-bold text-white mb-1">Pipelines ETL</span>
-            <span className="text-sm text-slate-400 font-medium">Unificación de Datos & BI</span>
+            <span className="text-3xl font-display font-bold text-white mb-1">WhatsApp → ERP</span>
+            <span className="text-sm text-slate-400 font-medium">Pedidos, audios y correos sin tipeo</span>
           </div>
           <div className="flex flex-col items-center text-center p-6 rounded-2xl glass-panel group hover:border-secondary/30 transition-colors">
             <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center mb-4 text-secondary group-hover:scale-110 transition-transform">
               <FileCheck2 className="w-6 h-6" />
             </div>
-            <span className="text-3xl font-display font-bold text-white mb-1">OCR & Visión</span>
-            <span className="text-sm text-slate-400 font-medium">Auditoría Documental y Planta</span>
+            <span className="text-3xl font-display font-bold text-white mb-1">Remitos ARCA</span>
+            <span className="text-sm text-slate-400 font-medium">Facturas, entregas y conciliación</span>
           </div>
           <div className="flex flex-col items-center text-center p-6 rounded-2xl glass-panel group hover:border-accent/30 transition-colors">
             <div className="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center mb-4 text-accent group-hover:scale-110 transition-transform">
               <Cpu className="w-6 h-6" />
             </div>
             <span className="text-3xl font-display font-bold text-white mb-1">2 a 4 Semanas</span>
-            <span className="text-sm text-slate-400 font-medium">Implementación de Alcance Cerrado</span>
+            <span className="text-sm text-slate-400 font-medium">Sin cambiar tu software actual</span>
           </div>
         </motion.div>
       </div>

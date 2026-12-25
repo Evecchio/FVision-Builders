@@ -1,8 +1,8 @@
 export const siteConfig = {
   name: "FVision",
-  title: "FVision | Ingeniería de Datos, IA Aplicada, MCP & Automatización B2B",
+  title: "FVision | Automatización de Pedidos, Remitos y Facturas para PyMEs",
   description:
-    "FVision — Consultoría de Ingeniería de Software, Datos, IA Agéntica (MCP), OCR & Visión Computacional y Machine Learning Predictivo. Primer módulo productivo en 2 a 4 semanas.",
+    "Automatizamos la carga manual de pedidos, remitos y facturas entre WhatsApp, correo, Excel y tu ERP en 2 a 4 semanas, sin cambiar tu sistema actual.",
   owner: "FVision",
   email: "ezequiel.vecchio.fv@gmail.com",
   whatsapp: "541126676941",

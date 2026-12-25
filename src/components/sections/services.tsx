@@ -4,48 +4,37 @@ import { ArrowRight, CheckCircle2 } from "lucide-react";
 export function Services() {
   const cases = [
     {
-      title: "Ingeniería de Datos & Inteligencia Operativa (BI / ETL)",
-      tag: "Ingeniería de Datos",
-      context: "Decisiones demoradas por información fragmentada entre el ERP, el CRM y múltiples hojas de cálculo manuales propensas a error.",
+      title: "Paso 01 · Captura Automática de Pedidos, Remitos y Facturas",
+      tag: "WhatsApp · Correo · ARCA",
+      context: "Pedidos que llegan por WhatsApp o audios, remitos firmados que vuelven tarde de la camioneta y facturas de proveedores que alguien tipea a mano.",
       work: [
-        "Pipelines automatizados de extracción, normalización y calidad de datos (ETL / ELT)",
-        "Consolidación en almacenes analíticos centralizados con monitoreo de integridad",
-        "Tableros ejecutivos en tiempo real para dirección, finanzas y operaciones"
+        "Lectura automática de facturas, remitos (QR fiscal ARCA) y mensajes de WhatsApp o correo",
+        "Registro inmediato de entregas y fotos de remitos firmados desde celulares Android",
+        "Cruce automático de transferencias bancarias y plataformas de cobro"
       ],
-      result: "Visibilidad operativa unificada y confiable para tomar decisiones basadas en datos reales sin depender de reportes manuales."
+      result: "Eliminación de la carga manual diaria y facturación el mismo día sin esperar papeles atrasados."
     },
     {
-      title: "Automatización de Procesos & Agentes de IA Operativos",
-      tag: "Automatización & IA Agéntica",
-      context: "Equipos calificados perdiendo horas diarias en carga manual de datos, cruce de planillas, seguimiento de correos operativos y tareas repetitivas.",
+      title: "Paso 02 · Validación con Control Humano y Conexión Segura (MCP)",
+      tag: "Human-in-the-Loop · MCP",
+      context: "Desconfianza en sistemas caja negra y pérdida de horas cruzando listas de precios, percepciones e importes entre planillas aisladas.",
       work: [
-        "Flujos de trabajo asistidos por agentes con reglas de comportamiento deterministas",
-        "Integración directa a bases de datos, correo corporativo y ERPs/CRMs existentes",
-        "Supervisión humana en puntos críticos de decisión (Human-in-the-Loop)"
+        "Reglas estrictas de validación que separan lo verificado de las excepciones para revisión en minutos",
+        "Conexión segura vía Protocolo MCP con ChatGPT, Claude, Microsoft Copilot Studio o Google Antigravity",
+        "Instalación en tus propios equipos con privacidad total de clientes y proveedores"
       ],
-      result: "Una operación de backoffice fluida que elimina cuellos de botella administrativos y errores de transcripción."
+      result: "Tu equipo mantiene el criterio y el control final mientras el asistente absorbe el trabajo mecánico repetitivo."
     },
     {
-      title: "Procesamiento Documental Inteligente (OCR) & Visión Computacional",
-      tag: "Extracción Documental & Visión",
-      context: "Cuellos de botella administrativos por carga manual de facturas, remitos y órdenes de compra, o controles de calidad visuales lentos en planta.",
+      title: "Paso 03 · Carga Directa al ERP y Reporte Diario de Caja",
+      tag: "Sin Cambiar tu Sistema",
+      context: "Sistemas de gestión cerrados (Tango, Bejerman, Holistor, Softland, SAP B1) y demoras hasta el cierre de la semana para conocer caja y cobranzas.",
       work: [
-        "Motores de extracción estructurada de comprobantes y validación fiscal automática (QR AFIP/ARCA)",
-        "Normalización de proveedores e imputación directa para conciliación contable",
-        "Inspección visual automatizada en línea operativa y logística (YOLOv8 / OpenCV)"
+        "Carga directa en tu ERP actual vía API o asistentes sobre Windows, Mac y Linux sin migrar nada",
+        "Resumen diario automático por WhatsApp con caja, ventas, entregas y vencimientos",
+        "Operación Digital Gestionada mes a mes para adaptar cambios de ARCA, bancos o proveedores"
       ],
-      result: "Reducción de más del 80% en tiempos de carga administrativa y trazabilidad visual continua en operaciones físicas."
-    },
-    {
-      title: "Modelos Predictivos & Sistemas de Conocimiento Privado (RAG)",
-      tag: "Machine Learning & RAG Privado",
-      context: "Compras de inventario reactivas, pérdida no anticipada de clientes o imposibilidad de consultar contratos y manuales sin exponer datos sensibles.",
-      work: [
-        "Modelos predictivos supervisados de pronóstico de demanda, stock y prevención de churn",
-        "Buscadores corporativos privados (Enterprise RAG) en infraestructura propia (VPC / On-Premise)",
-        "Citación exacta de documentos originales con cero fuga de información confidencial"
-      ],
-      result: "Anticipación comercial basada en modelos estadísticos y acceso instantáneo al conocimiento técnico y legal de la empresa."
+      result: "Números ordenados todos los días sin sumar estructura de sistemas, con opción de expandir a tableros de rentabilidad, IA privada o visión en planta en Fase 2."
     }
   ];
 
@@ -59,14 +48,14 @@ export function Services() {
             viewport={{ once: true }}
           >
             <span className="text-sm font-sans font-semibold uppercase tracking-wider text-primary mb-4 block">
-              Áreas de Práctica
+              Circuito Operativo FVision
             </span>
             <h2 className="text-3xl md:text-5xl font-display font-bold tracking-tight text-white mb-6">
-              Ingeniería aplicada para <br/>
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">escalar tu operación</span>
+              Una sola puerta de entrada <br/>
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">en 3 pasos concretos</span>
             </h2>
             <p className="text-lg font-sans text-slate-400 leading-relaxed">
-              Soluciones de alcance cerrado entregadas en ciclos de 2 a 4 semanas, listas para integrarse a los sistemas de tu empresa.
+              Pensado para fábricas PyME medianas, distribuidoras con reparto y estudios en Buenos Aires. En producción en 2 a 4 semanas sin cambiar tu sistema actual.
             </p>
           </motion.div>
         </div>

@@ -62,9 +62,9 @@ export function About() {
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900 via-transparent to-transparent z-10 opacity-60"></div>
               <Avatar size="lg" alt="Ezequiel - FVision" className="transition-transform duration-700 group-hover:scale-105" />
               <div className="absolute bottom-0 left-0 p-8 w-full z-20">
-                <h3 className="text-3xl font-display font-bold text-white mb-2">Ezequiel</h3>
+                <h3 className="text-3xl font-display font-bold text-white mb-2">Ezequiel Vecchio</h3>
                 <p className="text-primary font-sans text-sm font-semibold uppercase tracking-wider">
-                  Project Manager | IT & Digital Product
+                  Fundador de FVision · Automatización Operativa B2B
                 </p>
               </div>
             </div>
@@ -80,14 +80,14 @@ export function About() {
           >
             <div className="p-8 lg:p-10 glass-panel rounded-2xl border border-white/10 bg-slate-900/50">
               <p className="text-2xl md:text-3xl font-display font-bold text-white leading-tight mb-6">
-                Mi objetivo es liderar y transformar productos digitales que escalan operaciones reales.
+                Antes de escribir una sola línea de código, entendemos cómo opera tu empresa todos los días.
               </p>
               <div className="text-base md:text-lg font-sans text-slate-400 leading-relaxed space-y-6">
                 <p>
-                  A lo largo de mi trayectoria, he liderado proyectos tecnológicos y productos digitales de punta a punta, coordinando equipos multidisciplinarios para transformar requerimientos de negocio en soluciones operativas de alto impacto.
+                  En fábricas PyME, distribuidoras y estudios de Buenos Aires, el cuello de botella casi nunca es la falta de voluntad: es la sobrecarga de trabajo manual pasando pedidos, remitos y facturas entre WhatsApp, correo, Excel y el sistema de gestión.
                 </p>
                 <p>
-                  Especializado en metodologías ágiles, definición de alcance, especificación funcional y modelado de procesos (BPMN), aseguro entregas predecibles en tiempo, costo y calidad. No te hablo desde la teoría, sino desde lo que <span className="text-white font-semibold">funciona en producción</span>.
+                  Desde FVision lidero el relevamiento y puesta en marcha junto a nuestra célula senior de desarrollo y datos, entregando circuitos productivos en 2 a 4 semanas que <span className="text-white font-semibold">funcionan sobre tus programas actuales</span> con soporte mensual continuo.
                 </p>
               </div>
             </div>
